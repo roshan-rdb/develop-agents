@@ -63,6 +63,6 @@ app.MapPost("/api/chat", async (ChatRequest request,
 
 app.Run();
 
-record ChatRequest(string Message , string Context);
+record ChatRequest(string Message);
 
 
