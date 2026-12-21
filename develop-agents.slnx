@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/MinimalAgent/">
+    <Project Path="MinimalAgent/MinimalAgent.ApiService/MinimalAgent.ApiService.csproj" />
+    <Project Path="MinimalAgent/MinimalAgent.AppHost/MinimalAgent.AppHost.csproj" Id="b29fd6d7-c712-4095-89d1-6a9dce4b7ddc" />
+    <Project Path="MinimalAgent/MinimalAgent.ServiceDefaults/MinimalAgent.ServiceDefaults.csproj" />
+    <Project Path="MinimalAgent/MinimalAgent.Web/MinimalAgent.Web.csproj" />
+  </Folder>
+  <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
+  <Project Path="HelloAgent/HelloAgent.csproj" />
+  <Project Path="MultiTurn/MultiTurn.csproj" Id="5f8c1234-eda7-46cf-b476-ffd3728101eb" />
+  <Project Path="StructuredOutput/StructuredOutput.csproj" Id="7a64641d-8bfb-4e8a-95eb-59fb14cb28ea" />
+</Solution>
