@@ -1,12 +1,23 @@
 <Solution>
-  <Folder Name="/MinimalAgent/">
+  <Folder Name="/Basic/">
+    <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
+    <Project Path="HelloAgent/HelloAgent.csproj" />
+    <Project Path="MultiTurn/MultiTurn.csproj" Id="5f8c1234-eda7-46cf-b476-ffd3728101eb" />
+    <Project Path="StructuredOutput/StructuredOutput.csproj" Id="7a64641d-8bfb-4e8a-95eb-59fb14cb28ea" />
+  </Folder>
+  <Folder Name="/Basic/MinimalAgent/">
     <Project Path="MinimalAgent/MinimalAgent.ApiService/MinimalAgent.ApiService.csproj" />
     <Project Path="MinimalAgent/MinimalAgent.AppHost/MinimalAgent.AppHost.csproj" Id="b29fd6d7-c712-4095-89d1-6a9dce4b7ddc" />
     <Project Path="MinimalAgent/MinimalAgent.ServiceDefaults/MinimalAgent.ServiceDefaults.csproj" />
     <Project Path="MinimalAgent/MinimalAgent.Web/MinimalAgent.Web.csproj" />
   </Folder>
-  <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
-  <Project Path="HelloAgent/HelloAgent.csproj" />
-  <Project Path="MultiTurn/MultiTurn.csproj" Id="5f8c1234-eda7-46cf-b476-ffd3728101eb" />
-  <Project Path="StructuredOutput/StructuredOutput.csproj" Id="7a64641d-8bfb-4e8a-95eb-59fb14cb28ea" />
+  <Folder Name="/Memory/">
+    <Project Path="CustomContextProvider/CustomContextProvider.csproj" Id="07c1bc33-4b21-47d8-b7cf-1d1d2d50e032" />
+    <Project Path="MockCosmosDb/MockCosmosDb.csproj" Id="b3aef8ac-47bf-4942-b586-a996dd9ea10c" />
+  </Folder>
+  <Folder Name="/ToolUse/">
+    <Project Path="ApprovedRequiredFunc/ApprovedRequiredFunc.csproj" Id="724fbbb4-4c6d-4077-a5c3-5fd6fdfa13bd" />
+    <Project Path="CodeInterpreter/CodeInterpreter.csproj" Id="2f8c4569-aeeb-4bf6-a21b-1b8e800aa0d5" />
+    <Project Path="FunctionCall/FunctionCall.csproj" Id="19659639-82f5-4c8b-90fe-e5e61b20c384" />
+  </Folder>
 </Solution>
