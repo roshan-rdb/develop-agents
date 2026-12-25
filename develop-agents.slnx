@@ -20,4 +20,8 @@
     <Project Path="CodeInterpreter/CodeInterpreter.csproj" Id="2f8c4569-aeeb-4bf6-a21b-1b8e800aa0d5" />
     <Project Path="FunctionCall/FunctionCall.csproj" Id="19659639-82f5-4c8b-90fe-e5e61b20c384" />
   </Folder>
+  <Folder Name="/workflows/">
+    <Project Path="AgentsWorkflow/AgentsWorkflow.csproj" Id="24b96d6f-1557-4ffb-a4c6-2fd6b2525df6" />
+    <Project Path="FirstWorkflow/FirstWorkflow.csproj" Id="1c21e8a3-7a08-4e3a-a8aa-ea40d955309c" />
+  </Folder>
 </Solution>
