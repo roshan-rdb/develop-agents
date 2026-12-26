@@ -25,4 +25,9 @@
     <Project Path="AgentsWorkflow/AgentsWorkflow.csproj" Id="24b96d6f-1557-4ffb-a4c6-2fd6b2525df6" />
     <Project Path="FirstWorkflow/FirstWorkflow.csproj" Id="1c21e8a3-7a08-4e3a-a8aa-ea40d955309c" />
   </Folder>
+  <Folder Name="/workflows/MinimalAgentWithWorkflows/">
+    <Project Path="AppHost/AppHost.csproj" Id="111a6e2e-83d0-4fa9-9680-c1960472dce1" />
+    <Project Path="ServiceDefaults/ServiceDefaults.csproj" Id="bf2b03c0-514f-42d5-9901-294d77fd3f36" />
+    <Project Path="WebApi/WebApi.csproj" Id="d07e7c1c-e332-4cbc-9b1f-d4781a81a014" />
+  </Folder>
 </Solution>
