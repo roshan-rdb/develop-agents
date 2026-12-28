@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Agent2Agent/">
+    <Project Path="EnterpriseComplianceService/EnterpriseComplianceService.csproj" Id="0d61acee-ba30-483d-a2a4-1a675deeb8c5" />
+  </Folder>
   <Folder Name="/AgenticRag/">
     <Project Path="BasicTextRAGExample/BasicTextRAGExample.csproj" Id="935ebe3b-e9ec-47cc-97b9-a9bd27180be4" />
     <Project Path="QdrantVectorStore/QdrantVectorStore.csproj" Id="67b790f1-3984-44e7-97b1-0c500fc9c107" />
