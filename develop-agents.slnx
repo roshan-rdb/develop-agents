@@ -18,6 +18,10 @@
     <Project Path="MinimalAgent/MinimalAgent.ServiceDefaults/MinimalAgent.ServiceDefaults.csproj" />
     <Project Path="MinimalAgent/MinimalAgent.Web/MinimalAgent.Web.csproj" />
   </Folder>
+  <Folder Name="/MCP/">
+    <Project Path="HostedMcpGovernanceExample/HostedMcpGovernanceExample.csproj" Id="cfd61831-8b0c-456e-92b6-0a42b4fec601" />
+    <Project Path="LocalGitHubMcpExample/LocalGitHubMcpExample.csproj" Id="13816459-c0bd-4036-a566-db3b30069c18" />
+  </Folder>
   <Folder Name="/Memory/">
     <Project Path="CustomContextProvider/CustomContextProvider.csproj" Id="07c1bc33-4b21-47d8-b7cf-1d1d2d50e032" />
     <Project Path="MockCosmosDb/MockCosmosDb.csproj" Id="b3aef8ac-47bf-4942-b586-a996dd9ea10c" />
